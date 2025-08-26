@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import "tailwindcss";
+
+body {
+    scroll-behavior: smooth;
+    font-family: "Mulish", sans-serif;
+}
+
+:root {
+    --primary-color: #E20613;
+}
+
+.roboto {
+    font-family: 'Roboto', sans-serif;
+}
+
+.inter {
+    font-family: 'Inter', sans-serif;
+}
+
+.pp-box {
+    box-shadow: 0px 0px 10px 0px #00000040;
+}
+
+.mySwiper {
+    padding-top: 10px !important;
+}
+
+.mySwiper .swiper-pagination {
+    position: static;
+}
+
+.mySwiper .swiper-slide {
+    box-shadow: 0px 4px 8px 0px #0000001A;
+}
+
+.mySwiper .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background-color: black;
+    opacity: 1;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+    width: 9px !important;
+    height: 9px !important;
+    opacity: 1;
+}
+
+.mySwiper .swiper-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-menu a.active {
+    color: var(--primary-color) !important;
+}
+
+.hero-section-card {
+    box-shadow: 4px 4px 15px 1px #00000040;
+    backdrop-filter: blur(26px);
+}
+
+.hero-section-card-title {
+    position: relative;
+    width: fit-content;
+}
+
+.hero-section-card-title::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    right: -150px;
+    width: 198px;
+    height: 35px;
+    background: url('assets/Vector 11.svg') no-repeat center center/contain;
+}
+
+.contact-section-card {
+    box-shadow: 4px 4px 15px 1px #00000040;
+    backdrop-filter: blur(26px);
+}
+
+.contact-section-card-title {
+    position: relative;
+    width: fit-content;
+}
+
+.contact-section-card-title::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    right: -40px;
+    width: 198px;
+    height: 35px;
+    background: url('assets/Vector 11.svg') no-repeat center center/contain;
+}
+
+.plan-details-box {
+    box-shadow: 1.71px 1.71px 2.99px 1.71px #00000040;
+    backdrop-filter: blur(10.677966117858887px);
+    background: url(assets/119d94bad0034833b24f758655d191887a52c815.png) no-repeat center center/cover;
+}
+
+.duration-select-box:has(input[name="duration"]:checked) {
+    border-color: var(--primary-color);
+}
+
+.duration-button-group button {
+    box-shadow: 0px 3.24px 3.24px 0px #00000040;
+}
+
+.plan-detail-form input[name="additional-feature-1"]:checked::after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 5px;
+    width: 30%;
+    height: 80%;
+    border-right: 1px solid #000000;
+    border-bottom: 1px solid #000000;
+    transform: rotate(40deg);
+}
+
+.sim-type-select-box:has(input[name="sim-type"]:checked) {
+    border-color: var(--primary-color);
+    background-color: #FFE6E6;
+}
+
+.billing-details {
+    box-shadow: 0 0 4px 0 #00000040;
+}
+
+.auth-box {
+    background: url('/assets/Frame\ 3\ \(1\).png') no-repeat center center/cover;
+    backdrop-filter: blur(53px);
+}
+
+.auth-submit {
+    background: linear-gradient(90deg, #E20613 0%, #AF000A 53%);
+    transition: all 0.3s ease-in-out;
+}
+
+.auth-submit:hover {
+    background: #000;
+}
+
+#humburgerMenu {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+#humburgerMenu nav,
+#humburgerMenu div:not(#closeMenu) {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+@media only screen and (max-width: 1024px) {
+  .hero-section-card-title::after {
+    width: 170px;
+    height: 45px;
+    right: -40px;
+    bottom: -20px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .hero-section-card-title::after {
+    width: 100px;
+    height: 45px;
+    right: -30px;
+    bottom: -25px;
+  }
+
+  .billing-details {
+    box-shadow: unset;
+  }
+}
+
+
+/* dashboard styling */
+
+.active-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 50px;
+}

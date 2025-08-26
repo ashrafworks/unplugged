@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Bad Bunny</title>
+</head>
+
+<body>
+  <!-- header -->
+ <header id="site-header" class=" w-full">
+    <div class="max-w-[1100px] mx-auto flex items-center md:py-6 py-4 lg:px-0 px-5">
+      <div class="lg:w-[25%] w-[80%]">
+        <a href="/">
+          <img src="assets/Unplugged.svg" alt="">
+        </a>
+      </div>
+      <ul class="w-[50%] lg:flex hidden gap-10 justify-center">
+        <li><a href="/plans.html" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">Plans</a></li>
+        <li><a href="/#livestreaming" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">Live Streaming</a></li>
+        <li><a href="/#howitworks" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">How It Works</a></li>
+        <li><a href="/contact-us.html" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">Contact Us</a></li>
+      </ul>
+      <div class="w-[25%] lg:flex hidden gap-5 items-center">
+        <a href="/signup.html">
+          <button
+            class="roboto font-bold text-base text-white py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+            My Account
+          </button>
+        </a>
+      </div>
+      <div class="flex justify-end lg:hidden humburger-menu-icon cursor-pointer w-[20%]">
+          <svg width="19" height="15" viewBox="0 0 19 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.97485 1.97461H17.9748" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M1.97485 7.97461H17.9748" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M1.97485 13.9746H17.9748" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+      </div>
+    </div>
+
+    <div id="humburgerMenu"
+        class="fixed z-2 top-0 right-0 bg-black pt-[110px] px-5 min-h-[100%] min-w-[300px] transform translate-x-[350px] transition-transform duration-300">
+        <div
+          class="absolute top-3 right-3"
+          id="closeMenu">
+            <img src="assets/Close Icon.svg" alt="">
+        </div>
+        <nav class="flex space-y-10 flex-col">
+          <ul class="w-[50%] flex gap-10 justify-center flex-col">
+          <li><a href="/plans.html" class="roboto font-bold text-lg tracking-wide text-white">Plans</a></li>
+          <li><a href="/#livestreaming" class="roboto font-bold text-lg tracking-wide text-white">Live Streaming</a></li>
+          <li><a href="/#howitworks" class="roboto font-bold text-lg tracking-wide text-white">How It Works</a></li>
+          <li><a href="/contact-us.html" class="roboto font-bold text-lg tracking-wide text-white">Contact Us</a></li>
+        </ul>
+        </nav>
+        <div class="flex flex-row gap-3 mt-6">
+          <a href="/signin.html">
+            <button
+              class="roboto font-bold text-lg text-black py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-white transition-all duration-300 cursor-pointer">
+              My Account
+            </button>
+          </a>
+        </div>
+      </div>
+  </header>
+
+  <!-- main content -->
+  <div style="min-height: 100vh; width: 100%"
+    class="bg-white flex md:flex-row flex-col max-md:items-center gap-4 px-4 md:px-8 lg:px-12 py-16 roboto">
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 bg-black/40 hidden z-40"></div>
+
+    <!-- Sidebar -->
+    <div id="sidebar"
+      class="left-div fixed md:static max-md:top-[50%] max-md:left-[50%] max-md:-translate-[50%] h-fit md:h-fit w-[240px] md:w-[280px] lg:w-[350px] bg-[#f3f3f3] flex-col gap-2 rounded-lg max-md:shadow-2xl md:rounded-2xl px-3 lg:px-6 py-4 md:py-8 transform scale-0 md:scale-100 md:translate-x-0 transition-transform duration-300 z-50">
+      <div class="flex items-center p-2 md:gap-2 bg-white rounded-xl mb-3">
+        <img class="max-lg:w-12 max-md:w-10" src="assets/avatar.png" alt="" />
+        <div class="lg:space-y-1 max-md:-space-y-1">
+          <h4 class="max-lg:text-sm max-md:text-[12px]">Alexa Rawles</h4>
+          <p class="font-medium max-lg:text-sm max-md:text-[12px] text-[var(--primary-color)]">
+            Alexa23Rawles@gmail.com
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="account-details btn transition-colors duration-300 flex items-center gap-4 active-btn md:px-6 px-3 py-2 md:py-4 text-[12px] md:text-sm lg:text-lg">
+        <i class="fa-regular fa-user"></i>
+        <h4 class="cursor-pointer">Accounts Details</h4>
+      </div>
+
+      <div
+        class="plan-details btn transition-colors duration-300 flex items-center gap-4 text-[12px] md:text-sm lg:text-lg md:px-6 px-3 py-2 md:py-4">
+        <i class="fa-solid fa-list"></i>
+        <h4 class="cursor-pointer">Plan Details</h4>
+      </div>
+
+      <div
+        class="billing-information btn transition-colors duration-300 flex items-center gap-4 text-[12px] md:text-sm lg:text-lg md:px-6 px-3 py-2 md:py-4">
+        <i class="fa-solid fa-file-invoice"></i>
+        <h4 class="cursor-pointer">Billing Information</h4>
+      </div>
+
+      <div
+        class="manage-payment-method btn flex items-center gap-4 text-[12px] md:text-sm lg:text-lg md:px-6 px-3 py-2 md:py-4">
+        <i class="fa-regular fa-credit-card"></i>
+        <h4 class="cursor-pointer">Manage Payment Method</h4>
+      </div>
+
+      <div
+        class="flex transition-colors duration-300 items-center gap-4 text-[12px] md:text-sm lg:text-lg md:px-6 px-3 pt-2 md:pt-4 text-[var(--primary-color)]">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <h3 class="cursor-pointer">Logout</h3>
+      </div>
+    </div>
+
+    <!-- mobile filter buttons -->
+    <div id="menuBtn" class="bg-[#f3f3f3] px-6 py-4 md:hidden block w-full filter-div">
+      <i class="fas fa-filter"></i> filter
+    </div>
+
+    <!-- Right Content -->
+    <div
+      class="right-div bg-[#f3f3f3] md:h-[100vh] lg:h-[100vh] h-fit lg:w-[calc(100%_-_350px)] w-full md:w-[calc(100%_-_280px)] rounded-2xl px-6 py-4 md:py-12">
+      <!-- dynamic content showing -->
+
+      <!-- Account Details Content -->
+      <div id="account-details-content" class="">
+        <!-- small screen show user profile -->
+        <div class="flex md:hidden items-center p-2 gap-2 rounded-xl mb-18">
+          <img class="max-lg:w-12" src="assets/avatar.png" alt="" />
+          <div class="lg:space-y-1">
+            <h4 class="max-lg:text-sm">Alexa Rawles</h4>
+            <p class="font-medium max-lg:text-sm text-[var(--primary-color)]">
+              Alexa23Rawles@gmail.com
+            </p>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-2 grid-cols-1 gap-5">
+          <div class="flex flex-col gap-1">
+            <label for="full-name">Full Name</label>
+            <input class="bg-white px-3 py-1.5 rounded-full placeholder:text-[13px] placeholder:text-gray-400"
+              type="text" placeholder="Your First Name" />
+          </div>
+          <div class="flex flex-col gap-1 relative">
+            <label for="full-name">Uses Name</label>
+            <input class="bg-white px-3 py-1.5 rounded-full placeholder:text-[13px] placeholder:text-gray-400"
+              type="text" placeholder="Carl_mark" />
+           
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="full-name">Gender</label>
+            <input class="bg-white px-3 py-1.5 rounded-full placeholder:text-[13px] placeholder:text-gray-400"
+              type="text" placeholder="Your Gender" />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="full-name">Country</label>
+            <input class="bg-white px-3 py-1.5 rounded-full placeholder:text-[13px] placeholder:text-gray-400"
+              type="text" placeholder="United States" />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="full-name">Email Address</label>
+            <input class="bg-white px-3 py-1.5 rounded-full placeholder:text-[13px] placeholder:text-gray-400"
+              type="text" placeholder="farhsatonny@yahoo.com" />
+          </div>
+          <div class="flex flex-col gap-1 relative">
+            <label for="full-name">Password</label>
+            <input class="bg-white px-3 py-1.5 rounded-full placeholder:text-[13px] placeholder:text-gray-400"
+              type="text" placeholder="***********" />
+
+            <!-- eye icon  -->
+            <span class="absolute right-4 top-8"><i class="fa-solid fa-eye"></i></span>
+
+            <!-- change password link -->
+            <p id="change-password"
+              class="text-[var(--primary-color)] hover:border-b transition-all duration-300 text-[14px] font-medium absolute right-2 cursor-pointer">
+              Change Password
+            </p>
+          </div>
+        </div>
+
+        <!-- Chnage Password Popup div -->
+        <div id="change-password-popup"
+          class="scale-0 opacity-100 transition-transform duration-300 fixed z-80 top-[50%] left-[50%] -translate-[50%] bg-white sm:w-92 w-72 sm:px-8 px-4 py-4 pb-10 rounded-2xl shadow-2xl">
+          <div class="flex justify-end translate-x-0 sm:translate-x-5">
+            <span id="cross-btn" class="border-2 cursor-pointer rounded-full w-5 h-5 flex items-center justify-center">
+              <i class="fa-solid fa-xmark"></i>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-2 sm:gap-4 text-sm sm:text-lg sm:pt-6 w-full">
+            <label for="new-pass">New Password</label>
+            <input class="border p-2 rounded-xl border-gray-400" type="text" placeholder="AQER88@#SAF" />
+
+            <label for="new-pass">Confirm Password</label>
+            <input class="border p-2 rounded-xl border-gray-400" type="text" placeholder="AQER88@#SAF" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Plan Details Content -->
+
+      <div id="plan-details-content" class="hidden">
+        <div class="bg-white w-full flex md:flex-row flex-col max-md:gap-6 items-center justify-between px-4 py-6">
+          <div class="lg:w-16 w-16">
+            <img class="w-full h-full object-cover" src="assets/datapackage.png" alt="" />
+          </div>
+
+          <h3 class="text-[var(--primary-color)] font-bold text-xl lg:text-3xl">
+            Premium
+          </h3>
+          <p class="font-bold max-lg:text-[12px]">E-Sim</p>
+          <p class="font-bold max-lg:text-[12px]">3 Months</p>
+          <p class="font-bold max-lg:text-[12px]">5GB</p>
+          <p class="font-bold max-lg:text-[12px]">50MB left</p>
+        </div>
+
+        <div class="flex justify-end items-center mt-4">
+          <button id="uninstall-btn"
+            class="md:text-xl md:px-10 md:py-4 px-6 py-2 text-sm bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 text-white rounded-full space-x-2 cursor-pointer">
+            <i class="fa-regular fa-trash-can"></i>
+            <span>Uninstall</span>
+          </button>
+        </div>
+
+        <!-- Uninstall Popup div -->
+        <div id="uninstall-popup"
+          class="scale-0 transition-all duration-300 fixed z-80 top-[50%] left-[50%] -translate-[50%] sm:w-92 w-72 flex gap-2 justify-center items-center flex-col bg-white p-3 sm:p-4 sm:pb-8 rounded-xl shadow-2xl bg-[url('/assets/frame.png')] bg-no-repeat bg-right bg-contain">
+          <div class="flex justify-end translate-x-30 sm:translate-x-38">
+            <span id="hide-uninstall-popup"
+              class="border-2 cursor-pointer rounded-full w-5 h-5 flex items-center justify-center">
+              <i class="fa-solid fa-xmark"></i>
+            </span>
+          </div>
+
+          <div class="flex gap-2 items-center text-lg sm:text-2xl">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="w-8 h-8">
+              <!-- Triangle Background -->
+              <path fill="#facc15"
+                d="M569.517 440.013 327.515 40.013c-18.793-30.759-60.237-30.759-79.03 0l-242 400C-12.07 470.772 9.693 512 47.999 512h480c38.305 0 60.07-41.228 41.518-71.987z" />
+
+              <!-- Exclamation Line -->
+              <path fill="black"
+                d="M288 176c13.255 0 24 10.745 24 24v112c0 13.255-10.745 24-24 24s-24-10.745-24-24V200c0-13.255 10.745-24 24-24z" />
+
+              <!-- Exclamation Dot -->
+              <circle cx="288" cy="400" r="24" fill="black" />
+            </svg>
+            <span class="font-bold">Are You Sure?</span>
+          </div>
+          <p class="text-center sm:text-[16px] text-[12px] pt-2">
+            You're about to delete this plan. This action cannot be undone.
+          </p>
+          <div class="text-center">
+            <button
+              class="sm:px-8 px-4 py-2 bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 text-white text-sm rounded-lg">
+              Cancel
+            </button>
+            <button
+              class="sm:px-6 px-4 py-2 bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 text-white text-sm rounded-lg">
+              Yes, Delete Plan
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Billing Information Content -->
+
+      <div id="billing-details-content" class="hidden">
+        <div id="order-list" class="bg-white p-4 rounded-xl shadow-md w-full overflow-x-auto">
+          <table class="w-full lg:text-lg text-sm border-collapse">
+            <thead>
+              <tr class="border-b">
+                <th class="py-3 px-2 text-center">#</th>
+                <th class="py-3 px-2 text-center">Order ID</th>
+                <th class="py-3 px-2 text-center">Date</th>
+                <th class="py-3 px-2 text-center">Amount</th>
+                <th class="py-3 px-2 text-center">Status</th>
+                <th class="py-3 px-2 text-center">View</th>
+              </tr>
+            </thead>
+            <tbody class="text-gray-700 whitespace-nowrap">
+              <tr class="border-b">
+                <td class="py-3 px-2 text-center">1</td>
+                <td class="py-3 px-2 font-medium text-center">#ORD122</td>
+                <td class="py-3 px-2 text-center">2023-07-10</td>
+                <td class="py-3 px-2 text-center">356$</td>
+                <td class="py-3 px-2 text-center">
+                  <button
+                    class="bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 text-white text-[12px] md:text-sm max-w-22 w-14 lg:w-22 text-center py-2 rounded-md">
+                    Clear
+                  </button>
+                </td>
+                <td class="py-3 px-2 text-center">
+                  <span class="show-order-summary cursor-pointer">
+                    <i class="fa-solid fa-eye text-lg"></i>
+                  </span>
+                </td>
+              </tr>
+              <tr class="border-b">
+                <td class="py-3 px-2 text-center">2</td>
+                <td class="py-3 px-2 font-medium text-center">#ORD122</td>
+                <td class="py-3 px-2 text-center">2023-07-10</td>
+                <td class="py-3 px-2 text-center">356$</td>
+                <td class="py-3 px-2 text-center">
+                  <button
+                    class="bg-red-700 hover:bg-black transition-colors duration-300 text-white text-[12px] md:text-sm lg:w-22 w-14 text-center py-2 rounded-md">
+                    Cancel
+                  </button>
+                </td>
+                <td class="py-3 px-2 text-center">
+                  <span class="show-order-summary cursor-pointer">
+                    <i class="fa-solid fa-eye text-lg"></i>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-3 px-2 text-center">3</td>
+                <td class="py-3 px-2 font-medium text-center">#ORD122</td>
+                <td class="py-3 px-2 text-center">2023-07-10</td>
+                <td class="py-3 px-2 text-center">356$</td>
+                <td class="py-3 px-2 text-center">
+                  <button
+                    class="bg-yellow-600 hover:bg-black transition-colors duration-300 text-white text-[12px] md:text-sm lg:w-22 w-14 text-center py-2 rounded-md">
+                    Pending
+                  </button>
+                </td>
+                <td class="py-3 px-2 text-center">
+                  <span class="show-order-summary cursor-pointer">
+                    <i class="fa-solid fa-eye text-lg"></i>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Order Summary Popup -->
+        <div id="order-summary" class="bg-white text-gray-700 p-4 rounded-2xl relative hidden">
+          <!-- back button -->
+          <div id="back-btn"
+            class="bg-[white] hover:bg-black transition-colors duration-300 hover:text-white w-fit px-2 py-1 text-[#000000] font-semibold rounded-lg cursor-pointer">
+            <i class="fa-solid fa-arrow-left"></i> 
+          </div>
+
+          <div class="flex justify-center my-6">
+            <img class="max-sm:w-22" src="/assets/moxee-logo-color-pos-RGB 1.png" alt="" />
+          </div>
+
+          <!-- Customer name -->
+          <p class="font-semibold text-lg mb-4">Alexa Rawles</p>
+
+          <!-- Order Summary -->
+          <h2 class="font-semibold text-xl border-b border-gray-300 pb-2 mb-4">
+            Order Summary
+          </h2>
+
+          <!-- Item -->
+          <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-gray-300 pb-4 mb-4">
+            <div class="max-w-xl">
+              <h3 class="font-bold">Get esim (Qty:1)</h3>
+              <p class="text-[12px] text-gray-600 mt-1 leading-4">
+                Lorem ipsum odor amet, consectetur adipiscing elit. Id
+                malesuada urna laoreet porta; sollicitudin metus. Taciti
+                posuere curae torquent habitasse venenatis et diam. Integer
+                class tellus...
+              </p>
+              <button class="text-sm text-gray-600 font-bold underline mt-2">
+                Read More
+              </button>
+            </div>
+            <p class="font-medium mt-2 sm:mt-0">$1750.00</p>
+          </div>
+
+          <!-- Price Details -->
+          <div class="space-y-3">
+            <div class="flex justify-between text-sm sm:text-base">
+              <span class="font-semibold">Subtotal</span>
+              <span>$175.00</span>
+            </div>
+            <div class="flex justify-between text-sm sm:text-base">
+              <span class="font-semibold">Sim monthly plan</span>
+              <span>$175.00</span>
+            </div>
+            <div class="flex justify-between text-sm sm:text-base border-b border-gray-300 pb-3">
+              <span class="font-semibold">VAT</span>
+              <span>$175.00</span>
+            </div>
+
+            <!-- Total -->
+            <div class="flex justify-between items-center text-lg font-bold">
+              <span>Total</span>
+              <span class="text-black">$2125.00</span>
+            </div>
+          </div>
+
+          <!-- Print Button -->
+          <div class="flex justify-center mt-8">
+            <button
+              id="print-btn"
+              class="bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 text-white px-8 py-2 rounded-full cursor-pointer">
+              Print
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Manage Payment Method Content -->
+
+      <div id="payment-details-content" class="hidden">
+        <div class="w-full text-center bg-white py-4">
+          <h3 class="font-bold text-lg">Manage Payment Method</h3>
+        </div>
+
+        <div class="bg-white mt-4 px-3 py-2 space-y-3">
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2 items-center">
+              <img class="w-12" src="assets/visa.png" alt="" />
+              <span class="text-sm">Visa ending in 1112</span>
+            </div>
+            <i class="fa-solid fa-caret-up"></i>
+          </div>
+
+          <div class="flex justify-between max-md:gap-2 md:items-center flex-col md:flex-row">
+            <div class="text-sm">
+              <h6 class="font-bold">Name on Card</h6>
+              <p class="text-[12px]">Lorem, ipsum dolor.</p>
+            </div>
+            <div class="sm:space-x-2 mr-4 max-md:text-sm">
+              <button id="add-payment-method"
+                class="cursor-pointer bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 px-3 sm:px-5 py-1 text-white rounded-full">
+                Add
+              </button>
+              <button id="remove-payment-method"
+                class="cursor-pointer bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 px-3 sm:px-5 py-1 text-white rounded-full">
+                Remove
+              </button>
+              <button id="edit-payment-method"
+                class="cursor-pointer bg-[var(--primary-color)] hover:bg-black transition-colors duration-300 px-3 sm:px-5 py-1 text-white rounded-full">
+                Edit
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add and Edit Card Popup -->
+        <div id="payment-card-popup"
+          class="scale-0 transition-all duration-300 fixed z-80 top-[50%] left-[50%] -translate-[50%] bg-white p-4 rounded min-w-[300px]">
+          <div class="flex justify-between items-center border-b pb-3 border-gray-300">
+            <h2 class="md:text-2xl text-lg font-semibold">
+              Enter card details
+            </h2>
+            <button id="hide-payment-card-popup"
+              class="text-gray-500 hover:text-black text-2xl md:text-4xl cursor-pointer">
+              &times;
+            </button>
+          </div>
+          <!-- Form -->
+          <div class="mt-4 space-y-4 border-b pb-6 border-gray-300">
+            <div>
+              <label class="block text-sm font-medium text-gray-700">Card number</label>
+              <input type="text"
+                class="w-full rounded-full mt-1 px-3 py-2 border  focus:ring-2 focus:ring-[var(--primary-color)] outline-none"
+                placeholder="" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium text-gray-700">Nickname</label>
+              <input type="text"
+                class="w-full mt-1 rounded-full px-3 py-2 border  focus:ring-2 focus:ring-[var(--primary-color)] outline-none"
+                placeholder="" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium text-gray-700">Expiry date</label>
+              <input type="date"
+                class="w-full mt-1 rounded-full px-3 py-2 border  focus:ring-2 focus:ring-[var(--primary-color)] outline-none" />
+            </div>
+          </div>
+          <!-- Buttons -->
+          <div class="flex justify-end gap-2 mt-6">
+            <button class="px-4 py-2 max-md:text-[12px] rounded-full bg-black hover:bg-[var(--primary-color)] transition text-white ">
+              Close
+            </button>
+            <button class="px-4 py-2 max-md:text-[12px] bg-[var(--primary-color)] hover:bg-black transition text-white rounded-full">
+              Enter card details
+            </button>
+          </div>
+
+          <!-- Note -->
+          <p class="md:text-lg text-[12px] py-2 text-gray-600 mt-4">
+            please ensure that you enable your card for online payments from
+            your bank's app
+          </p>
+
+          <!-- Logos -->
+          <div class="flex items-center gap-2 mt-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" class="h-6" alt="visa" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" class="h-6" alt="visa" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" class="h-6" alt="visa" />
+          </div>
+        </div>
+
+        <!--  Remove Payment Information Popup -->
+        <div id="remove-payment-popup"
+          class="scale-0 transition-all duration-300 fixed z-80 top-[50%] left-[50%] -translate-[50%] bg-white p-4 rounded min-w-[300px]">
+          <div class="flex justify-between items-center border-b pb-3 border-gray-300">
+            <h2 class="md:text-2xl text-lg font-semibold text-gray-700">
+              Remove Payment Information
+            </h2>
+            <button id="hide-remove-payment-popup"
+              class="text-gray-500 hover:text-black text-2xl md:text-4xl cursor-pointer">
+              &times;
+            </button>
+          </div>
+
+          <!-- Note -->
+          <p class="md:text-lg text-[12px] py-2 text-gray-600 mt-4 pb-4 border-b border-gray-300">
+            If you don't want this payment method to be displayed in your list
+            of payment options, click "Confirm". (Disabling this payment
+            method will neither cancel any of your open order not fail any
+            automatic payments set up that use this method.)
+          </p>
+
+          <div class="flex justify-end gap-2 mt-6">
+            <button class="px-4 py-2 max-md:text-[12px] bg-[black] hover:bg-[var(--primary-color)] transition text-white rounded-full">
+              Cancel
+            </button>
+            <button class="px-4 py-2 max-md:text-[12px] bg-[var(--primary-color)] hover:bg-black  text-white rounded-full transition">
+              Confirm Remove
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End right div  -->
+    <!-- Change Password Overlay -->
+    <div id="popup-overlay" class="fixed inset-0 bg-black/40 hidden z-70"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="py-12 flex flex-col items-center gap-3 px-5 border-t border-[#D1D1D1]">
+      <img src="assets/Unplugged.svg" alt="">
+      <img src="assets/image 2.png" alt="">
+      <ul class="flex md:gap-10 gap-5 justify-center md:flex-row flex-col items-center">
+        <li><a href="/plans.html" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">Plans</a></li>
+        <li><a href="/#livestreaming" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">Live Streaming</a></li>
+        <li><a href="/#howitworks" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">How It Works</a></li>
+        <li><a href="/contact-us.html" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">Contact Us</a></li>
+      </ul>
+      <p class="roboto text-sm text-black text-center">
+        This service includes adult content. By signing up, you verify you are 18+.
+      </p>
+    </div>
+    <div class="flex">
+      <div class="md:w-[35%] w-[20%] rounded-tr-[100px] bg-[var(--primary-color)]"></div>
+      <div class="w-[60%] flex items-center justify-center flex-col md:py-4">
+        <p class="text-center roboto text-base text-black leading-6">©2025 Unplugged. All rights reserved.</p>
+      </div>
+      <div class="md:w-[35%] w-[20%] rounded-tl-[100px] bg-[var(--primary-color)]"></div>
+    </div>
+  </footer>
+
+  <!-- <script type="module" src="/src/main.js"></script> -->
+  <script type="module" src="/src/dashboard.js"></script>
+  <script>
+    const submenu = document.getElementById("humburgerMenu");
+    const openBtn = document.querySelector(".humburger-menu-icon");
+    const closeBtn = document.getElementById("closeMenu");
+
+    openBtn.addEventListener("click", () => {
+      console.log('button click')
+      submenu.classList.remove("translate-x-[350px]");
+      submenu.classList.add("translate-x-0");
+    });
+
+    closeBtn.addEventListener("click", () => {
+      submenu.classList.remove("translate-x-0");
+      submenu.classList.add("translate-x-[350px]");
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!submenu.contains(event.target) && !openBtn.contains(event.target)) {
+        submenu.classList.remove("translate-x-0");
+        submenu.classList.add("translate-x-[350px]");
+      }
+    });
+  </script>
+</body>
+
+</html>

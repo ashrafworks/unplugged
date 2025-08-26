@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Details</title>
+    
+</head>
+
+<body class="">
+    <!-- Header Content -->
+    <header id="header" class="min-h-[80px] w-full">
+         <!-- Header Component -->
+    </header>
+
+    <!-- Main Content -->
+    <div class="main max-w-[1220px] mx-auto px-3 sm:px-10">
+        <div class="mt-8">
+        <div
+          class="rounded-[20px] hero-section-card pt-7 md:pb-11 pb-9 flex justify-center"
+        >
+          <h1
+            class="font-bold italic md:text-[56px] sm:text-[30px] text-[26px] text-[#191919] text-center hero-section-card-title"
+          >
+            Product <span class="text-red-500">Details</span>
+          </h1>
+        </div>
+      </div>
+
+        <!-- info -->
+
+        <div class="bg-[#FFE6E6] shadow-xl px-4 rounded-2xl py-12 my-14  max-w-[700px] sm:px-10  sm:mx-auto">
+            <!-- Heading -->
+            <h2 class="text-[26px] font-bold italic text-center mb-6">Activate your sim</h2>
+
+            <!-- Steps -->
+            <div class="flex items-center justify-center mb-8">
+                <div class="flex items-center gap-2">
+                    <div
+                        class="w-8 h-8 flex items-center justify-center bg-[var(--primary-color)] text-white rounded-[50%] text-[12px] border border-[var(--primary-color)]">
+                        1
+                    </div>
+                    <div class="sm:w-40 w-15 h-[1px] bg-[var(--primary-color)]"></div>
+                    <div
+                        class="w-8 h-8 flex items-center text-[12px] justify-center border rounded-full text-gray-500 border-[var(--primary-color)]">
+                        2</div>
+                    <div class="sm:w-40 w-15 h-[1px] bg-[var(--primary-color)]"></div>
+                    <div
+                        class="w-8 h-8 flex items-center text-[12px] justify-center border rounded-full text-gray-500 border-[var(--primary-color)]">
+                        3</div>
+                </div>
+            </div>
+
+            <!-- Plan Info -->
+            <div>
+                <h3 class="text-xl font-bold">Plan Information</h3>
+                <div class="flex items-center gap-4 mb-6">
+                    <img src="assets/datapackage.png" alt="plan" class="sm:w-20 sm:h-20 w-15 h-15 rounded-md">
+                    <div class="space-y-1">
+                        <h3 class="font-bold text-[16px] sm:text-[16px]">1GB Unlimited</h3>
+                        <p class="sm:text-[16px] text-[16px]"><strong>Plan Details:</strong> Light Mobile 10GB</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMEI Check -->
+            <div>
+                <p class="font-bold text-xl mb-2">Check your IMEI Compatibility</p>
+
+                <!-- IMEI -->
+                <label class="text-[16px]">Enter your IMEI number
+                    <span class="text-blue-500 cursor-pointer ml-1">ℹ</span>
+                </label>
+                <div class="flex sm:flex-row flex-col mt-3 gap-2 mb-4">
+                    <input type="text" placeholder="Enter IMEI"
+                        class="flex-1 bg-white rounded-md px-3 py-2 text-[16px] focus:outline-none">
+                    <div class="text-right">
+                        <button
+                        class="bg-[var(--primary-color)] text-white text-[16px] hover:bg-black transition cursor-pointer px-4 py-2 rounded-full  ">Check</button>
+                    </div>
+                </div>
+
+                <!-- EID -->
+                <label class="text-[16px] font-medium ">Enter your EID (Embedded Identity Document)
+                    <span class="text-blue-500 cursor-pointer ml-1">ℹ</span>
+                </label>
+                <input type="text" placeholder="Enter IMEI"
+                    class="w-full flex-1 mt-3 bg-white rounded-md px-3 py-2 text-[16px] focus:outline-none">
+
+                <p class="font-bold text-md mb-2 mt-3">Already have a physical SIM card you want to use?</p>
+                <label class="text-[16px] ">Enter your SIM card number
+                    <span class="text-blue-500 cursor-pointer ml-1">ℹ</span>
+                </label>
+
+                <input type="text" placeholder="Enter IMEI"
+                    class="w-full flex-1 mt-3 bg-white rounded-md px-3 py-2 text-[16px] focus:outline-none">
+
+            </div>
+
+
+            <!-- Next Button -->
+            <div class="text-right mt-8 cursor-pointer">
+                <a href="./complete-activation.html" class="font-bold text-2xl inline-flex gap-2 items-center">
+                    Next <div
+                        class="text-[13px] w-5 h-5 bg-[var(--primary-color)] flex items-center justify-center text-white rounded-[50%]">
+                        ➜</div>
+                </a>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <!-- Footer Content -->
+    <footer id="footer">
+        <!-- footer Component -->
+    </footer>
+
+    <script type="module" src="src/checking-details.js"></script>
+    <script type="module" src="src/header.js"></script>
+    <script type="module" src="src/footer.js"></script>
+</body>
+
+</html>

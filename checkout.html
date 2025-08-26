@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout</title>
+    
+  </head>
+
+  <body>
+    <header id="header" class="min-h-[80px] w-full">
+      
+    </header>
+
+    <!-- Main Content -->
+    <div class="main max-w-[1220px] mx-auto px-3 sm:px-10">
+      <div class="mt-8">
+        <div
+          class="rounded-[20px] hero-section-card pt-7 md:pb-11 pb-9 flex justify-center"
+        >
+          <h1
+            class="font-bold italic md:text-[56px] sm:text-[30px] text-[26px] text-[#191919] text-center hero-section-card-title"
+          >
+            Checkout <span class="text-red-500">Details</span>
+          </h1>
+        </div>
+      </div>
+
+      <div class="bg-[#FFE6E6] shadow-xl rounded-2xl px-2 md:px-4 py-12 md:py-18 my-14"
+      >
+        <!-- Heading -->
+        <h2 class="text-[26px] font-bold italic text-center mb-6">
+          Complete Your Purchase
+        </h2>
+
+        <!-- Steps -->
+        <div class="flex items-center justify-center mb-8">
+          <div class="flex items-center gap-2">
+            <div
+              class="w-8 h-8 flex items-center justify-center rounded-[50%] text-[12px] border border-[var(--primary-color)]"
+            >
+              1
+            </div>
+            <div class="sm:w-40 w-20 h-[1px] bg-[var(--primary-color)]"></div>
+            <div
+              class="w-8 h-8 flex items-center text-[12px] justify-center border rounded-full border-[var(--primary-color)]"
+            >
+              2
+            </div>
+            <div class="sm:w-40 w-20 h-[1px] bg-[var(--primary-color)]"></div>
+            <div
+              class="w-8 h-8 flex items-center text-[12px] justify-center border text-white bg-[var(--primary-color)] rounded-full border-[var(--primary-color)]"
+            >
+              3
+            </div>
+          </div>
+        </div>
+
+        <form
+          action="/thankyou.html"
+          class="flex lg:flex-row flex-col sm:px-5 lg:gap-10 gap-12 md:mt-14 mt-0 mb-6"
+        >
+          <div class="lg:w-[50%]">
+            <div>
+              <div
+                class="customer-info w-full bg-white p-4 py-6 rounded-xl shadow-xl"
+              >
+                <div class="flex flex-col gap-3 mt-8">
+                  <div class="">
+                    <h3 class="text-[20px] font-bold text-black">
+                      Express Checkout
+                    </h3>
+                    <button
+                      class="cursor-pointer py-2 bg-[#1F1F1F] rounded-md w-full flex justify-center items-center mt-4"
+                    >
+                      <img src="assets/logos_google-pay.svg" alt="" />
+                    </button>
+                    <button
+                      class="cursor-pointer py-2 bg-[#1F1F1F] rounded-md w-full flex justify-center items-center mt-3"
+                    >
+                      <img src="assets/fa6-brands_apple-pay.svg" alt="" />
+                    </button>
+                  </div>
+
+                  <h3 class="text-lg font-bold mt-6">Card Information</h3>
+                  <div class="flex-1">
+                    <label for="ccardnum" class="font-bold text-sm text-black"
+                      >Card Number</label
+                    >
+                    <div class="relative">
+                      <img
+                        src="assets/famicons_card-outline.svg"
+                        alt=""
+                        class="absolute top-5 left-3"
+                      />
+                      <input
+                        type="text"
+                        name="ccardnum"
+                        id="ccardnum"
+                        placeholder="xxxx-xxxxx-xxxxxx-xx"
+                        class="w-full mt-3 mb-5 pl-11 pr-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[13px]"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-row flex-col sm:gap-8">
+                  <div class="flex-1">
+                    <label for="expmonth" class="font-bold text-sm text-black"
+                      >Exp. Month</label
+                    >
+                    <input
+                      type="number"
+                      name="expmonth"
+                      id="expmonth"
+                      placeholder="MM"
+                      class="w-full mt-3 mb-5 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[13px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="ccardnum" class="font-bold text-sm text-black"
+                      >Exp. Year</label
+                    >
+                    <input
+                      type="number"
+                      name="expyear"
+                      id="expyear"
+                      placeholder="YYYY"
+                      class="w-full mt-3 mb-5 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[13px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="cvv" class="font-bold text-sm text-black"
+                      >CVV</label
+                    >
+                    <input
+                      type="number"
+                      name="cvv"
+                      id="cvv"
+                      placeholder="XXXX"
+                      class="w-full mt-3 mb-5 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[13px]"
+                    />
+                  </div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-2">
+                  <label class="font-bold sm:text-lg text-sm text-black"
+                    >Accepted credit card types:</label
+                  >
+                  <div class="inline-flex items-center gap-2">
+                    <img src="assets/formkit_amex.svg" alt="" />
+                    <img src="assets/ri_visa-line.svg" alt="" />
+                    <img src="assets/logos_mastercard.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="personal-info bg-white p-4 py-12 rounded-xl mt-12 shadow-xl"
+              >
+                <h4 class="text-[16px] font-semibold mb-3">
+                  Returning customer?
+                  <span class="font-bold text-[var(--primary-color)]"
+                    >Click here to login</span
+                  >
+                </h4>
+                <h3 class="text-xl font-bold text-black md:mb-5 mt-0 mb-5">
+                  Personal Information
+                </h3>
+                <div class="grid sm:grid-cols-2 gap-x-1 gap-y-3">
+                  <div class="flex-1">
+                    <label for="fname" class="font-bold text-sm text-black"
+                      >First Name</label
+                    >
+                    <input
+                      type="text"
+                      name="fname"
+                      id="fname"
+                      placeholder="Full Name"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Last Name</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Last Name"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Phone Number</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Enter your number"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Email Address</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Enter Your Email"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1 col-span-2">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Street Address</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Enter Your Address"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+
+                  <div class="grid grid-cols-3 gap-x-4 col-span-2">
+                    <div class="flex-1">
+                      <label for="lname" class="font-bold text-sm text-black"
+                        >City</label
+                      >
+                      <input
+                        type="text"
+                        name="lname"
+                        id="lname"
+                        placeholder="Enter Your City"
+                        class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                      />
+                    </div>
+                    <div class="flex-1">
+                      <label for="lname" class="font-bold text-sm text-black"
+                        >Zip Code</label
+                      >
+                      <input
+                        type="text"
+                        name="lname"
+                        id="lname"
+                        placeholder="Zip Code"
+                        class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                      />
+                    </div>
+                    <div class="flex-1">
+                      <label for="lname" class="font-bold text-sm text-black"
+                        >Postal Code</label
+                      >
+                      <input
+                        type="text"
+                        name="lname"
+                        id="lname"
+                        placeholder="Postal Code"
+                        class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 mt-4">
+                <input type="checkbox" name="" id="" />
+                <p>Ship to a different address?</p>
+              </div>
+
+              <div
+                class="personal-info bg-white p-4 py-12 rounded-xl mt-12 shadow-xl"
+              >
+                <div class="grid sm:grid-cols-2 gap-x-1 gap-y-3">
+                  <div class="flex-1">
+                    <label for="fname" class="font-bold text-sm text-black"
+                      >First Name</label
+                    >
+                    <input
+                      type="text"
+                      name="fname"
+                      id="fname"
+                      placeholder="Full Name"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Last Name</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Last Name"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Phone Number</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Enter your number"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Email Address</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Enter Your Email"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+                  <div class="flex-1 col-span-2">
+                    <label for="lname" class="font-bold text-sm text-black"
+                      >Street Address</label
+                    >
+                    <input
+                      type="text"
+                      name="lname"
+                      id="lname"
+                      placeholder="Enter Your Address"
+                      class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                    />
+                  </div>
+
+                  <div class="grid grid-cols-3 gap-x-4 col-span-2">
+                    <div class="flex-1">
+                      <label for="lname" class="font-bold text-sm text-black"
+                        >City</label
+                      >
+                      <input
+                        type="text"
+                        name="lname"
+                        id="lname"
+                        placeholder="Enter Your City"
+                        class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                      />
+                    </div>
+                    <div class="flex-1">
+                      <label for="lname" class="font-bold text-sm text-black"
+                        >Zip Code</label
+                      >
+                      <input
+                        type="text"
+                        name="lname"
+                        id="lname"
+                        placeholder="Zip Code"
+                        class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                      />
+                    </div>
+                    <div class="flex-1">
+                      <label for="lname" class="font-bold text-sm text-black"
+                        >Postal Code</label
+                      >
+                      <input
+                        type="text"
+                        name="lname"
+                        id="lname"
+                        placeholder="Postal Code"
+                        class="w-full mt-3 px-3 py-2 border border-[#DFDFDF] rounded-md focus:outline-none focus:ring-2 focus:ring-[black] text-[#A2A2A2] text-[12px]"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:w-[50%]">
+            <div class="billing-details rounded-xl bg-white py-4 px-3 md:px-7">
+              <div class="relative pb-8 mt-6">
+                <h3 class="text-[26px] font-bold text-black">Order Summary</h3>
+                <div class="flex items-center gap-4 mt-2">
+                  <img
+                    src="assets/DesktopPackage.png"
+                    class="w-10 h-10"
+                    alt=""
+                  />
+                  <h4 class="font-bold text-lg">Package Name</h4>
+                </div>
+                <div class="flex gap-4 items-center mt-6 justify-between">
+                  <p class="text-[20px] text-black font-bold">Price</p>
+                  <p class="text-[18px] text-black text-right">$18</p>
+                </div>
+                <div class="flex gap-4 items-center mt-3 justify-between">
+                  <p class="text-[20px] text-black font-bold">Ship</p>
+                  <p class="text-[18px] text-black text-right">$15</p>
+                </div>
+              </div>
+              <div class="relative pb-4 border-b border-[#f0f0f0] mt-2">
+                <div class="flex gap-4 items-center mt-5 justify-between">
+                  <h3 class="text-[20px] font-bold text-black">Total</h3>
+                  <p
+                    class="text-[20px] text-[var(--primary-color)] font-bold text-right"
+                  >
+                    $40
+                  </p>
+                </div>
+              </div>
+              <div
+                class="relative pb-6 border-b border-[#f0f0f0] mt-6 collapsible-button cursor-pointer"
+              >
+                <div class="flex gap-4 items-center mt-5 justify-between">
+                  <h3
+                    class="text-[16px] font-bold text-black flex gap-2 md:items-start items-center cursor-pointer"
+                  >
+                    <img
+                      src="assets/Vector (1).svg"
+                      class="md:mt-2 w-3 collapsible-arrow transition-all duration-300"
+                    />
+                    Total Taxes & Surcharges
+                  </h3>
+                  <p
+                    class="text-[20px] text-[var(--primary-color)] font-bold text-right"
+                  >
+                    $2.46
+                  </p>
+                </div>
+              </div>
+              <div
+                class="relative border-b border-[#f0f0f0] collapsible-item overflow-hidden max-h-0 transition-all duration-300 ease-in-out -mt-[1px]"
+              >
+                <div class="flex gap-4 items-center justify-between mt-6">
+                  <p class="text-[13px] text-black font-medium">
+                    FEDERAL COST RECOVERY FEE
+                  </p>
+                  <p class="text-[13px] text-black text-right">$0.17</p>
+                </div>
+                <div class="flex gap-4 items-start mt-3 justify-between">
+                  <p class="text-[13px] text-black font-medium">
+                    FEDERAL UNIVERSAL SERVICE FUND
+                  </p>
+                  <p class="text-[13px] text-black text-right">$1.08</p>
+                </div>
+                <div class="flex gap-4 items-start mt-3 justify-between">
+                  <p class="text-[13px] text-black font-medium">
+                    FEDERAL NANPA FUND
+                  </p>
+                  <p class="text-[13px] text-black text-right">Free</p>
+                </div>
+                <div class="flex gap-4 items-start mt-3 justify-between">
+                  <p class="text-[13px] text-black font-medium">
+                    FCC REGULATORY FEE
+                  </p>
+                  <p class="text-[13px] text-black text-right">$0.01</p>
+                </div>
+                <div class="flex gap-4 items-start mt-3 justify-between">
+                  <p class="text-[13px] text-black font-medium">
+                    PREPAID WIRELESS 988 HEALTH CRISIS TAX
+                  </p>
+                  <p class="text-[13px] text-black text-right">$0.60</p>
+                </div>
+                <div class="flex gap-4 items-start mt-3 justify-between mb-7">
+                  <p class="text-[13px] text-black font-medium">
+                    STATE PREPAID WIRELESS E911 CHARGE
+                  </p>
+                  <p class="text-[13px] text-black text-right">$0.60</p>
+                </div>
+              </div>
+              <div class="relative pb-6 border-b border-[#f0f0f0] mt-6">
+                <div class="flex gap-4 items-center mt-5 justify-between">
+                  <h3
+                    class="text-[20px] font-bold text-black flex gap-2 items-start"
+                  >
+                    Total:
+                  </h3>
+                  <p
+                    class="text-[20px] text-[var(--primary-color)] font-bold text-right"
+                  >
+                    $42.46
+                  </p>
+                </div>
+              </div>
+              <div class="relative pb-6 border-b border-[#f0f0f0] mt-11">
+                <div class="flex gap-4 items-center mt-5 justify-between">
+                  <p class="text-[20px] text-black font-bold">Plan Summary:</p>
+                  <p class="text-[18px] text-black font-semibold text-right">
+                    $40
+                  </p>
+                </div>
+                <div class="flex gap-4 items-center mt-5 justify-between">
+                  <p class="text-[20px] text-black font-bold">
+                    taxes & surcharges:
+                  </p>
+                  <p class="text-[18px] text-black font-semibold text-right">
+                    2.46
+                  </p>
+                </div>
+                <div class="flex gap-4 items-center mt-5 justify-between">
+                  <p class="text-[20px] text-black font-bold">
+                    Service Charge:
+                  </p>
+                  <p class="text-[18px] text-black font-semibold text-right">
+                    $1
+                  </p>
+                </div>
+              </div>
+              <div class="relative pb-6 border-b border-[#f0f0f0] mt-6">
+                <div class="flex gap-4 items-center mt-5 justify-between">
+                  <h3
+                    class="text-[20px] font-bold text-black flex gap-2 items-start"
+                  >
+                    To Be Paid Now:
+                  </h3>
+                  <p
+                    class="text-[20px] text-[var(--primary-color)] font-bold text-right"
+                  >
+                    $43.46
+                  </p>
+                </div>
+              </div>
+              <div class="mt-7 mb-5 space-y-3">
+                <h3 class="font-bold text-[20px] text-black">
+                  Terms and Conditions
+                </h3>
+                <p class="text-[14px] text-black">
+                  I hereby authorize charges for a total of 41.65 through my
+                  credit/debit card. I understand that the charge on my
+                  credit/debit card is non-refundable under any circumstances.
+                  See service agreement.
+                </p>
+                <h3 class="font-bold text-[20px] text-black">
+                  Service Agreement
+                </h3>
+                <p class="text-[14px] text-black">
+                  The service provided by HelloPrepay is not associated with any
+                  carrier. By accepting this, you authorize the below payment on
+                  your account.
+                </p>
+                <div class="flex gap-2 md:items-start items-center">
+                  <input
+                    type="checkbox"
+                    name="tc-consent"
+                    id="tc-consent"
+                    class="md:mt-1"
+                  />
+                  <label for="tc-consent" class="text-[13px] text-black"
+                    >I agree to Terms and Conditions and Service
+                    Agreement</label
+                  >
+                </div>
+              </div>
+              <input
+                type="submit"
+                class="font-bold md:text-[18px] text-[14px] text-white py-4 sm:px-7 rounded-[40px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer w-full"
+                value="Confirm Purchase & Activate SIM"
+              />
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <footer id="footer">
+      <!-- footer Component -->
+    </footer>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="src/header.js"></script>
+    <script type="module" src="src/footer.js"></script>
+  </body>
+</html>

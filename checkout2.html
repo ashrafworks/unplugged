@@ -1,0 +1,102 @@
+<div class="max-w-[1000px] mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-6 px-6 py-12 mt-6 mb-16 rounded-2xl shadow-xl">
+    
+    <!-- Personal Details -->
+    <div class="bg-[#FFE6E6] shadow-md rounded-lg p-6">
+      <p class="text-sm mb-4">
+        Returning customer? 
+        <a href="#" class="text-yellow-500 font-medium">Click here to login</a>
+      </p>
+      
+      <h2 class="text-xl font-semibold mb-6">Personal Details</h2>
+
+      <div class="grid grid-cols-2 gap-4 mb-4">
+        <input type="text" placeholder="First Name *" class="border rounded-md px-3 py-2 w-full">
+        <input type="text" placeholder="Last Name *" class="border rounded-md px-3 py-2 w-full">
+      </div>
+
+      <div class="grid grid-cols-2 gap-4 mb-4">
+        <input type="text" placeholder="Phone *" class="border rounded-md px-3 py-2 w-full">
+        <input type="email" placeholder="Email Address *" class="border rounded-md px-3 py-2 w-full">
+      </div>
+
+      <input type="text" placeholder="Street address *" class="border rounded-md px-3 py-2 w-full mb-4">
+
+      <div class="grid grid-cols-3 gap-4 mb-4">
+        <select class="border rounded-md px-3 py-2 w-full">
+          <option>select an option</option>
+          <option>State 1</option>
+          <option>State 2</option>
+        </select>
+        <input type="text" placeholder="ZIP Code *" class="border rounded-md px-3 py-2 w-full">
+        <input type="text" placeholder="Town / City *" class="border rounded-md px-3 py-2 w-full">
+      </div>
+
+      <div class="flex items-center gap-2">
+        <input type="checkbox" id="ship" class="h-4 w-4">
+        <label for="ship" class="text-sm text-gray-700">Ship to a different address?</label>
+      </div>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="space-y-6">
+      <div class="bg-[#FFE6E6] shadow-md rounded-lg p-6">
+        <h2 class="text-xl font-semibold mb-4">Your Order</h2>
+        
+        <div class="flex justify-between border-b pb-2 mb-2">
+          <span class="font-medium">Product</span>
+          <span class="font-medium">Subtotal</span>
+        </div>
+        
+        <div class="flex justify-between mb-2">
+          <span>Spark (1GB)</span>
+          <span>$30.00 / month</span>
+        </div>
+        
+        <div class="flex justify-between mb-2 border-t pt-2">
+          <span>Subtotal</span>
+          <span>$30.00</span>
+        </div>
+        
+        <div class="flex justify-between mb-2">
+          <span>Initial Shipment</span>
+          <span class="text-green-500">Free shipping</span>
+        </div>
+        
+        <div class="flex justify-between font-semibold border-t pt-2">
+          <span>Total</span>
+          <span>$30.00</span>
+        </div>
+      </div>
+
+      <!-- Payment Section -->
+      <div class="bg-[#FFE6E6] shadow-md rounded-lg p-6">
+        <label class="flex items-center gap-2 mb-4">
+          <input type="radio" name="payment" checked class="accent-yellow-400">
+          <span>Credit card 
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Visa.svg/50px-Visa.svg.png" class="inline h-4 ml-2">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Mastercard-logo.png/50px-Mastercard-logo.png" class="inline h-4 ml-1">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/American_Express_logo_%282018%29.svg/50px-American_Express_logo_%282018%29.svg.png" class="inline h-4 ml-1">
+          </span>
+        </label>
+
+        <p class="text-sm mb-3">Pay with your credit card via Authorize.Net.</p>
+
+        <input type="text" placeholder="Card number *" class="border rounded-md px-3 py-2 w-full mb-3">
+
+        <div class="grid grid-cols-2 gap-4 mb-3">
+          <input type="text" placeholder="Expiry (MM/YY) *" class="border rounded-md px-3 py-2 w-full">
+          <input type="text" placeholder="Card code * (CVV)" class="border rounded-md px-3 py-2 w-full">
+        </div>
+
+        <p class="text-xs text-gray-600 mb-4">
+          Your personal data will be used to process your order, support your experience throughout this website, 
+          and for other purposes described in our 
+          <a href="#" class="text-yellow-500">privacy policy</a>.
+        </p>
+
+        <button class="w-full bg-yellow-400 text-white font-semibold py-3 rounded-md hover:bg-yellow-500 transition">
+          Place Order
+        </button>
+      </div>
+    </div>
+  </div> 

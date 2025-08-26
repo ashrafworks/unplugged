@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unplugged Mobile</title>
+</head>
+
+<body class="overflow-x-hidden">
+  <header id="site-header" class="absolute top-0 left-0 z-10 w-full">
+    <div class="max-w-[1100px] mx-auto flex items-center md:py-6 py-4 lg:px-0 px-5">
+      <div class="lg:w-[25%] w-[80%]">
+        <a href="/">
+          <img src="assets/Unplugged.svg" alt="">
+        </a>
+      </div>
+      <ul class="w-[50%] lg:flex hidden gap-10 justify-center">
+        <li><a href="/plans.html" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">Plans</a></li>
+        <li><a href="/#livestreaming" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">Live Streaming</a></li>
+        <li><a href="/#howitworks" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">How It Works</a></li>
+        <li><a href="/contact-us.html" class="roboto font-bold text-lg tracking-wide text-black hover:text-[var(--primary-color)]">Contact Us</a></li>
+      </ul>
+      <div class="w-[25%] lg:flex hidden gap-5 items-center">
+        <a href="/signin.html">
+          <button
+            class="roboto font-bold text-base text-white py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-black transition-all duration-300 hover:bg-[var(--primary-color)] cursor-pointer">
+            Sign In
+          </button>
+        </a>
+        <a href="/signup.html">
+          <button
+            class="roboto font-bold text-base text-white py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+            Sign Up
+          </button>
+        </a>
+      </div>
+      <div class="flex justify-end lg:hidden humburger-menu-icon cursor-pointer w-[20%]">
+          <svg width="19" height="15" viewBox="0 0 19 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.97485 1.97461H17.9748" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M1.97485 7.97461H17.9748" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M1.97485 13.9746H17.9748" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+      </div>
+    </div>
+
+    <div id="humburgerMenu"
+        class="fixed z-2 top-0 right-0 bg-black pt-[110px] px-5 min-h-[100%] min-w-[300px] transform translate-x-[350px] transition-transform duration-300">
+        <div
+          class="absolute top-3 right-3"
+          id="closeMenu">
+            <img src="assets/Close Icon.svg" alt="">
+        </div>
+        <nav class="flex space-y-10 flex-col">
+          <ul class="w-[50%] flex gap-10 justify-center flex-col">
+          <li><a href="/plans.html" class="roboto font-bold text-lg tracking-wide text-white">Plans</a></li>
+          <li><a href="/#livestreaming" class="roboto font-bold text-lg tracking-wide text-white">Live Streaming</a></li>
+          <li><a href="/#howitworks" class="roboto font-bold text-lg tracking-wide text-white">How It Works</a></li>
+          <li><a href="/contact-us.html" class="roboto font-bold text-lg tracking-wide text-white">Contact Us</a></li>
+        </ul>
+        </nav>
+        <div class="flex flex-row gap-3 mt-6">
+          <a href="/signin.html">
+            <button
+              class="roboto font-bold text-lg text-black py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-white transition-all duration-300 cursor-pointer">
+              Sign In
+            </button>
+          </a>
+          <a href="/signup.html">
+            <button
+              class="roboto font-bold text-lg text-white py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+              Sign Up
+            </button>
+          </a>
+        </div>
+      </div>
+  </header>
+
+  <div class="relative w-full 2xl:max-w-[1300px] mx-auto   ">
+    <!-- Hero Section -->
+    <div id="background-image" class="hidden lg:block absolute top-0 right-0 -z-20 lg:h-[103vh] 2xl:h-auto">
+      <img class="w-full h-full object-cover" src="assets/Union.png" alt="">
+    </div>
+
+    
+    <div class="max-w-[1000px] mx-auto md:px-15 px-4 md:pt-29 pt-19 pb-10 flex md:flex-row flex-col">
+      <div id="hero-left" class="md:w-[65%] space-y-2 flex pt-10 justify-center flex-col">
+        <h2 class="roboto font-bold md:text-[60px] text-[45px] text-[#191919] md:leading-[72px] leading-[50px]">
+          Ditch boring. <br>
+          Get turned on.
+        </h2>
+        <h4 class="roboto font-bold md:text-[22px] text-[20px] text-[var(--primary-color)]">Your phone plan just got…personal.</h4>
+        <h3 class="roboto font-bold md:text-[46px] text-[35px] text-[#191919]">Join the $45 Plan </h3>
+        <p class="roboto md:text-[18px] w-[90%] leading-6 text-lg text-black">Includes unlimited talk, text, 5GB data + access to exclusive lifestyle
+          content.</p>
+        <a href="#">
+          <button
+            class="roboto font-bold md:text-xl text-lg text-white py-2 px-6 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+            Join Now
+          </button>
+        </a>
+      </div>
+      <div id="hero-right" class="md:w-[42%] md:block flex justify-center md:px-0 px-6 md:mt-0 mt-7">
+        <img src="assets/attractive-young-brunette-woman-using-mobile-phone-smiling-camera 1.png" alt="">
+      </div>
+    </div>
+  
+
+  <!-- Live Streaming section -->
+  <div id="livestreaming" class="max-w-[1100px] mx-auto py-12 px-5 flex md:flex-row flex-col items-center justify-center md:gap-12" id="livestreaming">
+    <div id="livestreaming-left" class="md:w-[55%] gap-2 flex flex-col justify-center">
+      <h2 class="roboto font-bold md:text-[48px] text-[45px] text-[#191919] leading-11">Welcome to Unplugged Live Streaming</h2>
+      <h5 class="roboto font-bold md:text-[25px] text-xl text-[var(--primary-color)]">Real. Raw. Unfiltered.</h5>
+      <p class="roboto md:text-[18px] w-[70%] text-lg text-black md:leading-[unset] leading-5">Tired of watered down content and censored conversations?</p>
+      <p class="roboto md:text-[18px] w-[80%] pt-4 text-lg text-black md:leading-[unset] leading-5 ">Stream freely with Unplugged the platform that lets you see it all, the way it was meant to be seen.</p>
+      <a href="#">
+        <button
+          class="roboto font-bold md:text-xl text-lg text-white py-2 px-6 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+          Watch Now
+        </button>
+      </a>
+    </div>
+    <div id="livestreaming-right" class="md:w-[45%] md:mt-0 mt-12">
+      <img src="assets/Group 69.png" alt="">
+    </div>
+  </div>
+
+  <!-- Plan Section -->
+  <div id="plans" class="max-w-[900px] mx-auto py-12 px-5">
+    <h2 class="roboto font-bold md:text-[49px] text-[45px] md:leading-[unset] leading-[51px] text-black text-center">Plan Price Data Lifestyle Access</h2>
+
+    <div class="flex gap-7 md:mt-23 mt-7 md:flex-row flex-col md:px-0 px-10">
+      <div id="basic-plan" class="flex-1 p-5 pt-10 rounded-[20px] pp-box flex justify-center flex-col items-center ">
+        <img src="assets/01.svg" alt="">
+        <h3 class="roboto font-bold text-[38px] mt-4 text-[#191B21]">Basic</h3>
+        <p class="roboto font-bold text-[13px] text-[#747474]">1GB Pefect For Beginners</p>
+        <h3 class="roboto font-bold text-[60px] text-black">$15<span
+            class="roboto font-bold text-base text-black">/month</span></h3>
+        <a href="/plan-details.html">
+          <button
+            class="roboto font-bold md:text-xl text-lg text-white py-2 px-8 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+            Choose Plan
+          </button>
+        </a>
+      </div>
+
+      <div id="premium-plan" class="flex-1 p-5 pt-10 rounded-[20px] pp-box flex justify-center flex-col items-center bg-[var(--primary-color)] relative md:-mt-8 md:mb-8">
+        <img src="assets/image 1.png" class="absolute -top-7 -right-7" alt="">
+        <img src="assets/03.svg" alt="">
+        <h3 class="roboto font-bold text-[38px] mt-4  text-white">Premium</h3>
+        <p class="roboto font-bold text-[13px] text-white">5GB Power for the Everyday Hustle</p>
+        <h3 class="roboto font-bold text-[60px] text-white">$45<span
+            class="roboto font-bold text-base text-white">/month</span></h3>
+        <a href="/plan-details.html">
+          <button
+            class="roboto font-bold md:text-xl text-lg text-[var(--primary-color)] py-2 px-8 rounded-[25px] bg-white hover:bg-black hover:text-white transition-all duration-300 cursor-pointer">
+            Choose Plan
+          </button>
+        </a>
+      </div>
+
+      <div id="plus-plan" class="flex-1 p-5 pt-10 rounded-[20px] pp-box flex justify-center flex-col items-center ">
+        <img src="assets/02.svg" alt="">
+        <h3 class="roboto font-bold text-[38px] mt-4 text-[#191B21]">Plus</h3>
+        <p class="roboto font-bold text-[13px] text-[#747474]">3GB Great for Daily Users</p>
+        <h3 class="roboto font-bold text-[60px] text-black">$25<span
+            class="roboto font-bold text-base text-black">/month</span></h3>
+        <a href="/plan-details.html">
+          <button
+            class="roboto font-bold md:text-xl text-lg text-white py-2 px-8 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+            Choose Plan
+          </button>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- her world section -->
+  <div class="max-w-[1000px] mx-auto py-12 px-16 flex md:flex-row flex-col items-center" id="herworld">
+    <div id="herworld-left" class="md:w-[50%] space-y-2">
+      <h2 class="roboto font-bold md:text-[48px] text-[45px] text-[#191919] leading-12">Unlock Her Life.</h2>
+      <p class="roboto md:text-[19px] font-medium text-lg text-black md:leading-[unset] leading-5">She films everything. You get to see it all. No scripts. No filters.</p>
+      <h5 class="roboto font-bold md:text-[24px] text-xl text-[var(--primary-color)]">Teaser thumbnails:</h5>
+      <ul class="roboto md:text-[18px] md:leading-[unset] leading-5 text-lg text-black list-disc pl-5">
+        <li>A hand lighting a candle</li>
+        <li>A mirror selfie in lingerie</li>
+        <li>A “Morning After” breakfast sho</li>
+      </ul>
+      <a href="#">
+        <button
+          class="roboto font-bold md:text-xl text-lg text-white py-2 px-8 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+          Upgrade to Watch 🔞
+        </button>
+      </a>
+    </div>
+    <div id="herworld-right" class="md:w-[50%] md:mt-0 mt-12">
+      <img src="assets/Images.png" alt="">
+    </div>
+  </div>
+
+  <!-- how it works section -->
+  <div class="max-w-[1000px] mx-auto py-12 px-5 flex gap-7 md:flex-row flex-col items-center" id="howitworks">
+    <div id="howitworks-left" class="md:w-[35%]">
+      <img src="assets/ChatGPT-Image-Jul-4,-2025,-01_44_15-AM 1.png" alt="">
+    </div>
+    <div id="howitworks-right" class="md:w-[65%] space-y-4 flex flex-col justify-center">
+      <h2 class="roboto font-bold md:text-[48px] text-[45px] text-[#191919] leading-12">Wireless Features Section</h2>
+      <p class="roboto md:text-[18px] text-lg mt-2 text-black space-y-5">
+        ✅ Unlimited Talk & Text 
+      </p>
+      <p class="roboto md:text-[18px] text-lg text-black">
+        📶 Nationwide 4G/5G coverage 
+      </p>
+      <p class="roboto md:text-[18px] text-lg text-black">
+        🔒 Private, secure billing 
+      </p>
+      <p class="roboto md:text-[18px] text-lg text-black">
+        🎁 Cancel anytime
+      </p>
+      <a href="/plans.html">
+        <button
+          class="roboto font-bold md:text-xl text-lg text-white py-2 px-8 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+          Join Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Testimonials -->
+
+  <div class="max-w-[1150px] mx-auto py-12 lg:px-20 md:px-5 px-10">
+    <h2 class="roboto font-bold md:text-[48px] text-[45px] text-[#191919] leading-12 text-center">Testimonials</h2>
+
+    <div class="swiper mySwiper mt-5">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide p-8">
+          <img src="assets/Stars.svg" alt="">
+          <p class="inter font-sm text-[#494949] text-[14px] mt-6">Fast speeds and even faster customer support absolutely love it!</p>
+          <div class="flex gap-x-5 mt-6 items-center">
+            <img src="assets/Avatar Image.png" alt="">
+            <div class="flex flex-col">
+              <p class="roboto font-semibold text-base text-[#333333]">Chris Gayle</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide p-8">
+          <img src="assets/Stars.svg" alt="">
+          <p class="inter font-sm text-[#494949] text-[14px] mt-6">I only joined for the content ended up loving the mobile service too.</p>
+          <div class="flex gap-x-5 mt-6 items-center">
+            <img src="assets/Avatar Image (1).png" alt="">
+            <div class="flex flex-col">
+              <p class="roboto font-semibold text-base text-[#333333]">Mike Judo</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide p-8">
+          <img src="assets/Stars.svg" alt="">
+          <p class="inter font-sm text-[#494949] text-[14px] mt-6">Didn’t expect a phone plan to come with her. Absolute 10/10.</p>
+          <div class="flex gap-x-5 mt-6 items-center">
+            <img src="assets/Avatar Image (2).png" alt="">
+            <div class="flex flex-col">
+              <p class="roboto font-semibold text-base text-[#333333]">Jerome Bell</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide p-8">
+          <img src="assets/Stars.svg" alt="">
+          <p class="inter font-sm text-[#494949] mt-6">Fast speeds and even faster customer support absolutely love it!</p>
+          <div class="flex gap-x-5 mt-6 items-center">
+            <img src="assets/Avatar Image.png" alt="">
+            <div class="flex flex-col">
+              <p class="roboto font-semibold text-base text-[#333333]">Chris Gayle</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide p-8">
+          <img src="assets/Stars.svg" alt="">
+          <p class="inter font-sm text-[#494949] mt-6">I only joined for the content ended up loving the mobile service too.</p>
+          <div class="flex gap-x-5 mt-6 items-center">
+            <img src="assets/Avatar Image (1).png" alt="">
+            <div class="flex flex-col">
+              <p class="roboto font-semibold text-base text-[#333333]">Mike Judo</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide p-8">
+          <img src="assets/Stars.svg" alt="">
+          <p class="inter font-sm text-[#494949] mt-6">Didn’t expect a phone plan to come with her. Absolute 10/10.</p>
+          <div class="flex gap-x-5 mt-6 items-center">
+            <img src="assets/Avatar Image (2).png" alt="">
+            <div class="flex flex-col">
+              <p class="roboto font-semibold text-base text-[#333333]">Jerome Bell</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination mt-5"></div>
+    </div>
+  </div>
+
+  </div>
+
+  <footer>
+    <div class="py-12 flex flex-col items-center gap-3 px-5 border-t border-[#D1D1D1]">
+      <img src="assets/Unplugged.svg" alt="">
+      <img src="assets/image 2.png" alt="">
+      <ul class="flex md:gap-10 gap-5 justify-center md:flex-row flex-col items-center">
+        <li><a href="/plans.html" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">Plans</a></li>
+        <li><a href="/#livestreaming" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">Live Streaming</a></li>
+        <li><a href="/#howitworks" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">How It Works</a></li>
+        <li><a href="/contact-us.html" class="roboto font-bold text-xl tracking-wide hover:text-[var(--primary-color)] text-black">Contact Us</a></li>
+      </ul>
+      <p class="roboto text-sm text-black text-center">
+        This service includes adult content. By signing up, you verify you are 18+.
+      </p>
+    </div>
+    <div class="flex">
+      <div class="md:w-[35%] w-[20%] rounded-tr-[100px] bg-[var(--primary-color)]"></div>
+      <div class="w-[60%] flex items-center justify-center flex-col md:py-4">
+        <p class="text-center roboto text-base text-black leading-6">©2025 Unplugged. All rights reserved.</p>
+      </div>
+      <div class="md:w-[35%] w-[20%] rounded-tl-[100px] bg-[var(--primary-color)]"></div>
+    </div>
+  </footer>
+
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="src/animate.js"></script>
+</body>
+
+</html>

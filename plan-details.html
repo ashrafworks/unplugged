@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan Details</title>
+</head>
+
+<body>
+  <header id="header" class="min-h-[80px] w-full">
+    
+  </header>
+
+
+  <div class=" max-w-[1220px] mx-auto px-3 sm:px-10 ">
+
+    <div class=" mt-8 ">
+
+      <div class="rounded-[20px] hero-section-card pt-7 md:pb-11 pb-9 flex justify-center">
+        <h1 class=" font-bold italic md:text-[60px] text-[30px] text-[#191919] text-center hero-section-card-title ">
+          Product <span class="text-red-500">Detail</span>
+        </h1>
+      </div>
+    </div>
+
+    <div class="flex md:flex-row flex-col items-starts gap-4 py-14">
+      <div
+        class="flex items-center rounded-md border border-[#b8b8b8ee]  p-4 flex-col md:gap-0 gap-y-2 md:w-[30%] w-full relative">
+        <div class="sticky top-0 left-0">
+          <img src="assets/DesktopPackage.png" alt="">
+
+          <div class="flex justify-center flex-col">
+
+            <h4 class="text-[20px] font-bold mt-3">Description</h4>
+            <p class=" text-sm leading-10 text-[#191919] mt-2">
+              Reduced speed after 0.5GB  <br>
+              Unlimited calls  <br>
+              Unlimited calls and text messages
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="md:w-[70%] w-full">
+        <form action="/checking-details.html" class="plan-detail-form">
+          <h3 class=" font-bold text-[30px] text-[#191919]">$45 - Premium</h3>
+          <h3 class=" font-bold lg:text-[26px] mt-3 text-[18px] leading-7 text-black mb-6 ">Which SIM type would
+            you
+            like to use?</h3>
+          <div class="flex gap-6 md:flex-row flex-col">
+            <label for="esim"
+              class="rounded-lg border border-[#FFA4AA] px-7 py-4 bg-[#FFE6E6] flex-1 cursor-pointer sim-type-select-box open-popup-btn"
+              data-popup="#popup-overlay">
+              <div class="flex items-center gap-2">
+                <input type="radio" id="esim" name="sim-type" value="1 GB"
+                  class="cursor-pointer w-4 h-4 appearance-none checked:border-[var(--primary-color)] checked:border-5 border-2 rounded-full">
+                <div class="flex flex-col">
+                  <label for="esim" class=" font-bold text-sm text-[#1F1F1F] cursor-pointer"> eSIM
+                    (Digital)</label>
+                  <p class=" font-medium text-[14px] text-[#717171]">Includes digital delivery</p>
+                </div>
+              </div>
+            </label>
+            <label for="sim-card"
+              class="rounded-lg border border-[#FFA4AA] px-7 py-4 bg-[#FFE6E6] flex-1 cursor-pointer sim-type-select-box open-popup-btn"
+              data-popup="#popup-overlay-2">
+              <div class="flex items-center gap-2">
+                <input type="radio" id="sim-card" name="sim-type" value="SIM Card"
+                  class="cursor-pointer w-4 h-4 appearance-none checked:border-[var(--primary-color)] checked:border-5 border-2 rounded-full">
+                <div class="flex flex-col">
+                  <label for="sim-card" class=" font-bold text-sm text-[#1F1F1F] cursor-pointer">SIM Card</label>
+                  <p class=" font-medium text-[14px] text-[#717171]">Includes digital delivery</p>
+                </div>
+              </div>
+            </label>
+          </div>
+          <div class="flex md:items-start items-start flex-col gap-4 mt-7">
+            <input type="submit" value="Continue"
+              class=" font-bold text-[16px] text-white py-2 px-9 rounded-[50px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer">
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer id="footer">
+    <!-- footer Component -->
+  </footer>
+
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="src/header.js"></script>
+  <script type="module" src="src/footer.js"></script>
+</body>
+
+</html>

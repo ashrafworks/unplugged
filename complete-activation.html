@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Details</title>
+</head>
+
+<body>
+    <!-- Header Content -->
+    <header id="header" class="min-h-[80px] w-full">
+       <!-- Header Component -->
+    </header>
+
+
+    <!-- Main Content -->
+    <div class="main max-w-[1220px] mx-auto px-3 sm:px-10">
+
+        <div class="mt-8">
+        <div
+          class="rounded-[20px] hero-section-card pt-7 md:pb-11 pb-9 flex justify-center"
+        >
+          <h1
+            class="font-bold italic md:text-[56px] sm:text-[30px] text-[26px] text-[#191919] text-center hero-section-card-title"
+          >
+            Completed <span class="text-red-500">Activation</span>
+          </h1>
+        </div>
+      </div>
+
+
+        <div class="bg-[#FFE6E6] shadow-xl rounded-2xl py-12 px-4 my-14 max-w-[700px] mx-auto">
+            <!-- Heading -->
+            <h2 class=" text-[26px] font-bold italic text-center mb-6">Activate your device</h2>
+
+            <!-- Steps -->
+            <div class="flex items-center justify-center mb-8">
+                <div class="flex items-center gap-2">
+                    <div
+                        class="w-8 h-8 flex items-center justify-center bg-[var(--primary-color)] text-white rounded-[50%] text-[12px] border border-[var(--primary-color)]">
+                        1
+                    </div>
+                    <div class="sm:w-40 w-15 h-[1px] bg-[var(--primary-color)]"></div>
+                    <div
+                        class="w-8 h-8 flex items-center text-[12px] justify-center border rounded-full text-gray-500 border-[var(--primary-color)]">
+                        2</div>
+                    <div class="sm:w-40 w-15 h-[1px] bg-[var(--primary-color)]"></div>
+                    <div
+                        class="w-8 h-8 flex items-center text-[12px] justify-center border rounded-full text-gray-500 border-[var(--primary-color)]">
+                        3</div>
+                </div>
+            </div>
+
+            <!-- Activation Section -->
+            <h3 class="text-xl font-bold mb-3">Complete activation and add to cart</h3>
+
+            <!-- Addresses -->
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                <div>
+                    <label for="address-1" class="font-bold text-[16px]">Address 1</label>
+                    <input type="text" placeholder="Address"
+                        class="border border-gray-400 bg-white rounded-md px-3 py-2 w-full focus:outline-none text-[16px]">
+                </div>
+                <div>
+                    <label for="address-1" class="font-bold text-[16px]">Address 1</label>
+                    <input type="text" placeholder="Address"
+                        class="border border-gray-400 bg-white rounded-md px-3 py-2 w-full focus:outline-none text-[16px]">
+                </div>
+            </div>
+
+            <!-- SIM Number -->
+            <p class="text-[14px] mb-3 font-bold">
+                Already have a physical T-Mobile SIM card you want to use?
+            </p>
+            <p class="font-bold text-xl mb-3">
+
+                Enter your T-Mobile SIM card number </p>
+            <input type="text" placeholder="SIM card number"
+                class="mb-4 border border-gray-400 bg-white rounded-md px-3 py-2 w-full focus:outline-none text-[16px]">
+
+            <!-- Additional Features -->
+            <h3 class="font-bold text-[16px] mb-1">Add Additional plan features</h3>
+            <p class="text-[14px] mb-4">placeholder copy talking about benefits of adding features now.</p>
+
+            <div class="grid sm:grid-cols-2 gap-4 mb-6">
+                <!-- Option 1 -->
+                <label
+                    class="border border-gray-400 rounded-lg p-4 flex justify-between items-start cursor-pointer bg-white">
+                    <div>
+                        <input type="radio" name="plan" checked class="mr-2 accent-[var(--primary-color)]">
+                        <span class="font-semibold">international</span>
+                        <div class="pl-6">
+                            <p class="text-[12px] mb-2 text-gray-500">Talk + Text</p>
+                            <p class="text-[12px] text-gray-500">No daily limit</p>
+                            <p class="text-[12px] text-gray-500">30 Days</p>
+                        </div>
+                    </div>
+                    <span class="font-semibold">+ $15</span>
+                </label>
+
+                <!-- Option 2 -->
+                <label
+                    class="border border-gray-400 rounded-lg p-4 flex justify-between items-start cursor-pointer  bg-white">
+                    <div>
+                        <input type="radio" name="plan" class="mr-2 accent-[var(--primary-color)]">
+                        <span class="font-semibold">Canada and Mexico</span>
+                        <div class="pl-6">
+                            <p class="text-[12px] mb-2 text-gray-500">Feature</p>
+                            <p class="text-[12px] text-gray-500">No daily limit</p>
+                            <p class="text-[12px] text-gray-500">30 Days</p>
+                        </div>
+                    </div>
+                    <span class="font-semibold">+ $5</span>
+                </label>
+            </div>
+
+            <!-- Subtotal + Next -->
+            <div class="text-right">
+                <p class="font-semibold text-sm">Subtotal: <span class="text-black text-lg">$20</span></p>
+                <a href="./checkout.html" class="font-bold text-2xl inline-flex gap-2 items-center">
+                    Next <div
+                        class="text-[13px] w-5 h-5 bg-[var(--primary-color)] flex items-center justify-center text-white rounded-[50%]">
+                        ➜</div>
+                </a>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <!-- Footer Content -->
+    <footer id="footer">
+        <!-- footer Component -->
+    </footer>
+
+    <script type="module" src="src/checking-details.js"></script>
+    <script type="module" src="src/header.js"></script>
+    <script type="module" src="src/footer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,172 @@
+<div id="header-component">
+      <div
+        class="max-w-[1220px] mx-auto flex items-center justify-between  relative md:py-6 py-4 md:px-10 px-3"
+      >
+        <div class="">
+          <a href="/">
+            <img src="assets/Unplugged.svg" alt="" />
+          </a>
+        </div>
+        <ul class="lg:flex text-[16px] 2xl:text-xl hidden gap-8 justify-center">
+          <li>
+            <a
+              href="/plans.html"
+              class="font-bold tracking-wide text-black hover:text-[var(--primary-color)]"
+              >Live Streaming</a
+            >
+          </li>
+          <li>
+            <a
+              href="/#livestreaming"
+              class="font-bold tracking-wide text-black hover:text-[var(--primary-color)]"
+              >Plans</a
+            >
+          </li>
+          <li>
+            <a
+              href="/#livestreaming"
+              class="font-bold tracking-wide text-black hover:text-[var(--primary-color)]"
+              >Phones</a
+            >
+          </li>
+          <li>
+            <a
+              href="/#howitworks"
+              class="font-bold tracking-wide text-black hover:text-[var(--primary-color)]"
+              >How It Works</a
+            >
+          </li>
+          <li>
+            <a
+              href="/contact-us.html"
+              class="font-bold tracking-wide text-black hover:text-[var(--primary-color)]"
+              >Contact Us</a
+            >
+          </li>
+        </ul>
+
+        <!-- Login Button -->
+        <div
+          id="loginBtn"
+          class="relative lg:flex hidden z-10 bg-[var(--primary-color)] text-white px-3 py-1 rounded-full font-bold cursor-pointer  items-center gap-1"
+        >
+          Login Here
+          <i
+            class="fa-solid fa-chevron-down transition-all duration-500 text-[12px]"
+          ></i>
+        </div>
+
+        <!-- Popup -->
+        <div
+          id="loginPopup"
+          class="p-4 rounded-2xl lg:flex flex-col absolute right-7 -top-30 z-1 hidden gap-2 items-center bg-[#FFE6E6] transition-all duration-700 opacity-0"
+        >
+          <a href="/signin.html">
+            <button
+              class="font-bold text-[14px] text-white py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-black transition-all duration-300 hover:bg-[var(--primary-color)] cursor-pointer"
+            >
+              Sign In
+            </button>
+          </a>
+          <a href="/signup.html">
+            <button
+              class="font-bold text-[14px] text-white py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer"
+            >
+              Sign Up
+            </button>
+          </a>
+        </div>
+
+        <div
+          class="flex justify-end lg:hidden humburger-menu-icon cursor-pointer w-[20%]"
+        >
+          <svg
+            width="19"
+            height="15"
+            viewBox="0 0 19 15"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M1.97485 1.97461H17.9748"
+              stroke="black"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M1.97485 7.97461H17.9748"
+              stroke="black"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M1.97485 13.9746H17.9748"
+              stroke="black"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Mobile navbar -->
+      <div
+        id="humburgerMenu"
+        class="fixed z-2 top-0 right-0 bg-black pt-[110px] px-5 min-h-[100%] min-w-[300px] transform translate-x-[350px] transition-transform duration-300"
+      >
+        <div class="absolute top-3 right-3" id="closeMenu">
+          <img src="assets/Close Icon.svg" alt="" />
+        </div>
+        <nav class="flex space-y-10 flex-col">
+          <ul class="w-[50%] flex gap-10 justify-center flex-col">
+            <li>
+              <a
+                href="/plans.html"
+                class="font-bold text-lg tracking-wide text-white"
+                >Plans</a
+              >
+            </li>
+            <li>
+              <a
+                href="/#livestreaming"
+                class="font-bold text-lg tracking-wide text-white"
+                >Live Streaming</a
+              >
+            </li>
+            <li>
+              <a
+                href="/#howitworks"
+                class="font-bold text-lg tracking-wide text-white"
+                >How It Works</a
+              >
+            </li>
+            <li>
+              <a
+                href="/contact-us.html"
+                class="font-bold text-lg tracking-wide text-white"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="flex flex-row gap-3 mt-6">
+          <a href="/signin.html">
+            <button
+              class="font-bold text-lg text-black py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-white transition-all duration-300 cursor-pointer"
+            >
+              Sign In
+            </button>
+          </a>
+          <a href="/signup.html">
+            <button
+              class="font-bold text-lg text-white py-2 xl:px-9 lg:px-7 px-7 rounded-[25px] bg-[var(--primary-color)] hover:bg-black transition-all duration-300 cursor-pointer"
+            >
+              Sign Up
+            </button>
+          </a>
+        </div>
+      </div>
+</div>
